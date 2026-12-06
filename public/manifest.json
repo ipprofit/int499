@@ -1,0 +1,42 @@
+{
+  "name": "StreamList",
+  "short_name": "StremList",
+  "desctription": "EZ Tech",
+  "start-url": "/",
+  "display": "standalone",
+  "background_color": "#0f0f0f",
+  "theme_color": "#1a1a2e",
+  "orientation": "any",
+  "scope": "/",
+  "lang": "en-US",
+  "categories": ["entertainment", "products"],
+  "icons" : [
+    {
+      "src": "/icons/icons-192.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icons-512.png",
+      "sizes": "512x512",
+      "types": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icons-512-maskable.png",
+      "sizes": "512x512",
+      "types": "image/png",
+      "purpose": "any"
+    },
+  ],
+  "screennshots": [
+    {
+      "scr": "/screenshots/desktop.png",
+      "sizes" : "1280x720",
+      "types": "image/png",
+      "form_factor": "wide",
+      "label": "StreamList desktop view"
+    }
+    }
+]
